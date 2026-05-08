@@ -1,0 +1,20 @@
+# Terraform state files
+*.tfstate
+*.tfstate.backup
+
+# Local Terraform directories
+.terraform/
+
+# Crash log files
+crash.log
+
+# Sensitive keys
+*.pem
+*.key
+
+# Local output files
+ip_notepad.txt
+
+# Ignore editor temporary files
+*~
+*.swp
